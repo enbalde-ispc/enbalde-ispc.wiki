@@ -1,0 +1,25 @@
+== Proyecto ISPC-Ecommerce ==
+EnBalde - Heladería
+
+==INTEGRANTES==
+
+{| class="wikitable" style="margin:auto"
+|-
+! NOMBRE!! GITHUB !! CONTACTO
+|-
+| Lidio Guedez || lidioguedez || g.abelardo@gmail.com
+|-
+| Pamela Sol Pilotti  || Pamela198713 || pamelasol13@hotmail.com
+|-
+| Leonardo Daniel Vivas || LeonardoEC || leonardoa173@gmail.com
+|-
+| Roberto Alfonso || rpgrca || roberto.carlos.alfonso@gmail.com
+|-
+| Lucia Ailen Leonetti || LuciaL152 || leonettil152@gmail.com
+|-
+| Facundo Manuel Díaz  || facumd || facudiaz173@hotmail.com
+|-
+| Yuliana Paula Capdevila || YuliCap || yulicapdevila92@gmail.com
+|}
+
+
