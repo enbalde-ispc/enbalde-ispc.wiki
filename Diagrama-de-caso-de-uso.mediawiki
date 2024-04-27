@@ -1,0 +1,13 @@
+==Diagrama de Casos de Uso==
+===Diagrama de casos de uso general===
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-de-casos-de-uso-general.png]]
+
+===Diagrama de casos de uso para ABM de productos===
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-alta-producto.png]]
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-modificar-producto.png]]
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-borrar-producto.png]]
+
+===Diagrama de casos de uso para tipo de productos===
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-alta-tipo-producto.png]]
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-modificacion-tipo-producto.png]]
+[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-borrar-tipo-producto.png]]
