@@ -1,1 +1,5 @@
-aca se detalla
+# Planificación:
+
+# Revisión:
+
+# Retrospectiva:
