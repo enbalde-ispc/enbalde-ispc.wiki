@@ -1,4 +1,4 @@
-==Diagrama de Casos de Uso==
+==Diagramas de Casos de Uso==
 ===Diagrama de casos de uso general===
 [[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-de-casos-de-uso-general.png]]
 
