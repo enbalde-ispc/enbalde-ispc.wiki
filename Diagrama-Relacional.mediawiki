@@ -1,2 +1,2 @@
 ==Diagrama Relacional==
-[[https://github.com/fmdcba/enbalde-ispc/blob/dev/documentacion/diagrama-relacional.png]]
+[[https://github.com/enbalde-ispc/enbalde-ispc/assets/15602473/643d4db8-76de-4620-939b-02c7cb7ad318.png]]
