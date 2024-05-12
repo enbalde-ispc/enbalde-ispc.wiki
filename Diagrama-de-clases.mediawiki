@@ -1,3 +1,3 @@
 ==Diagrama de clases==
 
-![diagrama-de-clases](https://github.com/enbalde-ispc/enbalde-ispc/assets/15602473/48a58081-c408-41e1-8506-eafe95e81212)
+[[https://github.com/enbalde-ispc/enbalde-ispc/assets/15602473/48a58081-c408-41e1-8506-eafe95e81212.png]]
