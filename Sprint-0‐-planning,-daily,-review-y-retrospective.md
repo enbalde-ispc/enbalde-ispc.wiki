@@ -8,5 +8,3 @@ se opto por cambiar el enfoque principal del producto, desde bootcampAr a Embald
 
 
 
-# Retrospectiva:
-El equipo si bien sigue siendo unido en cuabnto a los mismos integrantes, hubo cuestiones de tiempo, organizacion, diferencias de ideas que llevaron a realizar las actividades en un muy ajustado tiempo. La falta de comunicación impidió en muchas oportunidades el avance en tiempo y forma.
