@@ -139,10 +139,6 @@ El sistema Enbalde será un producto diseñado para trabajar tanto en entornos w
 
 ![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/15602473/a3fad65d-75b8-4368-b1df-9f211e177077)
 
-`**Agregar imgs Mobile**`
-
-[Link al documento de Figma con “Maquetado de Pantallas”](#)
-
 #### 2.2 Características de los usuarios
 
 | Tipo de usuario | Formación | Actividades |
