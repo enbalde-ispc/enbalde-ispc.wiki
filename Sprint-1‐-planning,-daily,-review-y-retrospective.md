@@ -31,5 +31,5 @@ Modelo de Caso de Uso y Diagrama de Clases .(1 mínimo. Ej. CRUD de Producto o S
 Creación de Apis Rest para: manipular los productos (alta, baja, modificación, lectura, listar), para el carrito de compras y finalmente para lograr la autenticación (login y registro de usuario).
 Cumplimos con los requisitos solicitados. 
 
-# Retrospectiva:
+
 
