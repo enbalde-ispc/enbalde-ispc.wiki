@@ -137,8 +137,7 @@ Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y
 #### 2.1 Perspectiva del producto
 El sistema Enbalde será un producto diseñado para trabajar tanto en entornos web como mobile, de utilización rápida y eficaz. Contendrá alta, baja, modificacion y consulta de productos, registro de ventas, autenticación de usuarios y pasarela de pagos.
 
-
-![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/95236196/0562e3e6-9ebe-4da5-8ae3-2ab5fb8a833c)
+![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/15602473/a3fad65d-75b8-4368-b1df-9f211e177077)
 
 `**Agregar imgs Mobile**`
 
