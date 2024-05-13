@@ -60,10 +60,11 @@ Año: 2024
 
     - [3.1.4 - Sprints](#314-sprints)
 
-- [4. Anexo de bitácora II](#4-anexo-de-bitácora-ii)
+- [4. Anexo de bitácora](#4-anexo-de-bitácora)
 
   - [4.1 Sprint 0](#41-sprint-0)
 
+  - [4.2 Sprint 1](#42-sprint-1)
 
 ---
 
@@ -214,9 +215,28 @@ El sistema Enbalde será un producto diseñado para trabajar tanto en entornos w
 | - | - | - | - | - |
 | 0 | Fecha de inicio: 11/04/2024 (Aproximadamente) / Fecha Cierre: 28/04/2024 | #US00, #TK32, #TK33, #TK34, #TK33 | - Definir los roles de los miembros del equipo Scrum (Scrum master y Developer team). Documentar en la Wiki del Proyecto - Evaluar el contenido y distribución previa de la tienda para que se adecue al nuevo desarrollo de e-commerce / carrito de compras, analizando los requerimientos necesarios. Lo mismo ocurrirá con la App - Plantear Historias de Usuarios en base a los requerimientos del proyecto teniendo en cuenta una redacción y nomenclatura adecuada, ej “#US01 Como usuario quiero registrarme en el sitio web para comprar uno o varios productos” y su respectivos criterios de aceptación. Pueden utilizar la siguiente plantilla: Plantilla Historias de Usuario - Definir la documentación del proyecto mediante el documento IEEE830 - Crear un proyecto estilo kanban en Github - Definir la estructura de páginas en la Wiki del repositorio en github a fin de poder documentar: Nombre y apellido de los integrantes del equipo como así también los roles de cada quién, registro de ceremonias de scrum: planning, review y retrospective (para esta última es importante publicar además el plan de mejora a ejecutar en la siguiente iteración), documento IEEE830 del proyecto | problemas con la accesibilidad y el funcionamiento de la versión web de del sistema planteado en un principio y la dificultad que supone el mejorar dicho producto, además los reducidos tiempo llevaron a la necesidad de cambiar de dirección y trabajar sobre otra idea que nos permitiera cumplir con los requisitos solicitados por el cliente |
 
-
-### 4. Anexo de Bitácora II
+### 4. Anexo de Bitácora
 
 #### 4.1 Sprint 0
 
 El cliente ha pedido conexión tanto de la versión web como mobile del sistema. Se ha decidido cambiar de producto, y no continuar con BootcampAr (Sistema de venta de cursos) debido a las limitaciones de tiempo para corregir la parte web. Es por ello que se ha propuesto Enbalde (Sistema de venta para heladerías) como la nueva alternativa a seguir, dejando mayor margen para realizar la parte mobile desde 0 (cero) y asi poder llegar con los tiempos para la entrega final.
+
+### 4.2 Sprint 1
+
+Nuevos features para la aplicación web:
+
+Se agregó stripe al sistema de pago, para las compras dentro del sistema por parte del usuario:
+
+![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/95236196/3c95711d-f5bb-427f-920d-8656edf05b36)
+![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/95236196/d6d48b74-0aa8-4f63-95d7-60d5956738b9)
+
+Por otro lado, se ha incluido un nuevo feature para el sistema de administrador, mediante el cual puede personalizar el sitio (Cambiar logo, título y descripcion principal e información de contacto):
+
+![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/15602473/f8fb14de-3c54-4d9e-903f-b3bd8e46bb67)
+
+A su vez, se han actualizado los diagramas y la base de datos para que incluyeran las mejoras añadidas.
+
+Se continúa trabajando en el look and feel de la página web, y en cuanto a la versión móvil, se han creado algunas pantallas (login, registro, perfil, catalogo) y se conecta a la base de datos que utiliza el backend de django.
+
+![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/95236196/d03dea73-c685-4acb-9ea0-daa8d9564387)
+![image](https://github.com/enbalde-ispc/enbalde-ispc/assets/95236196/74c6a0fd-194e-417b-b759-0bed84299796)
