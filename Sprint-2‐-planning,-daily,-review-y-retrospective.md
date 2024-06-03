@@ -1,4 +1,5 @@
 # Planificación:
+El grupo tuvo la reunión de equipo el día viernes a las 20 hs se organizaron para crear historias de usuarios, tk, luego se distribuyen las mismas se organiza la wiki y la documentación. Se empieza a trabajar y cada 15 días se hacen reuniones para ajustar algu detalle.  
 
 # Revisión:
 
