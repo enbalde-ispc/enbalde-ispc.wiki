@@ -2,7 +2,7 @@
 
 # Revisión:
 
-Fecha de cierre 03/06/24
+Fecha de cierre 03 de junio de 2024
 
 Deben referirse a lo realizado en el Módulo Programador Aplicaciones Móviles mencionado más arriba, y enfatizar en mejoras de desarrollo del mismo, como por ejemplo revisar que tenga la aplicación lo siguiente:
 
