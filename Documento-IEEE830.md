@@ -20,7 +20,7 @@ Año: 2024
 | - | - | - | - |
 | 240427 | | Pamela Sol Pilotti - Lidio A. Guedez - Yuliana Paula Capdevila - Leonardo Vivas - Lucia Ailen Leonetti - Roberto Alfonso - Facundo M. Díaz C. | |
 | 240513 | | Idem | Actualización Sprint 1 |
-
+|        | | Pamela Sol Pilotti - Yuliana Paula Capdevila - Leonardo Vivas - Lucia Ailen Leonetti - Roberto Alfonso - Facundo M. Díaz      | Actualización Sprint 2 |
 ---
 
 ## Contenido
