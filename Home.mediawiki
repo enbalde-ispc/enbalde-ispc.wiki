@@ -6,8 +6,8 @@ EnBalde - Heladería
 {| class="wikitable" style="margin:auto"
 |-
 ! NOMBRE!! GITHUB !! CONTACTO
-|-
-| Lidio Guedez || lidioguedez || g.abelardo@gmail.com
+
+
 |-
 | Pamela Sol Pilotti  || Pamela198713 || pamelasol13@hotmail.com
 |-
