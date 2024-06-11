@@ -1,0 +1,1 @@
+Link del Elevator pitch: https://www.youtube.com/watch?v=EqFfTr-PTMA&ab_channel=EnbaldeHelados
